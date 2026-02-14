@@ -1,0 +1,28 @@
+# Salesforce
+.sfdx/
+.sf/
+.localdevserver/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+
+# Logs
+*.log
+debug/
+
+# Temp
+*.tmp
+*.bak
+
+# Scratch org auth
+authFile.json
